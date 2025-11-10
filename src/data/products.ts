@@ -1,4 +1,3 @@
-
 export interface Product {
   id: string;
   code: string;
@@ -23,7 +22,7 @@ export const products: Product[] = [
     price: 750,
     priceWithVat: 870,
     volume: '750ml',
-    image: '/placeholder.svg',
+    image: '/products/strawberry.png',
     category: 'regular',
     color: 'bg-nextarix-strawberry',
     featured: true
@@ -36,7 +35,7 @@ export const products: Product[] = [
     price: 750,
     priceWithVat: 870,
     volume: '750ml',
-    image: '/placeholder.svg',
+    image: '/products/blue%20caracao.png',
     category: 'regular',
     color: 'bg-nextarix-blueberry',
     featured: true
@@ -49,7 +48,7 @@ export const products: Product[] = [
     price: 750,
     priceWithVat: 870,
     volume: '750ml',
-    image: '/placeholder.svg',
+    image: '/products/chocolate.png',
     category: 'regular',
     color: 'bg-nextarix-chocolate'
   },
@@ -61,7 +60,7 @@ export const products: Product[] = [
     price: 750,
     priceWithVat: 870,
     volume: '750ml',
-    image: '/placeholder.svg',
+    image: '/products/vanilla.png',
     category: 'regular',
     color: 'bg-nextarix-vanilla',
     featured: true
@@ -74,7 +73,7 @@ export const products: Product[] = [
     price: 850,
     priceWithVat: 986,
     volume: '750ml',
-    image: '/placeholder.svg',
+    image: '/products/Golden%20Peach.png',
     category: 'regular',
     color: 'bg-nextarix-peach'
   },
@@ -86,7 +85,7 @@ export const products: Product[] = [
     price: 750,
     priceWithVat: 870,
     volume: '750ml',
-    image: '/placeholder.svg',
+    image: '/products/Peppermint.png',
     category: 'regular',
     color: 'bg-nextarix-mint'
   },
@@ -98,7 +97,7 @@ export const products: Product[] = [
     price: 750,
     priceWithVat: 870,
     volume: '750ml',
-    image: '/placeholder.svg',
+    image: '/products/caramel.png',
     category: 'regular',
     color: 'bg-nextarix-caramel'
   },
@@ -122,7 +121,7 @@ export const products: Product[] = [
     price: 750,
     priceWithVat: 870,
     volume: '750ml',
-    image: '/placeholder.svg',
+    image: '/products/hazelnut.png',
     category: 'regular',
     color: 'bg-nextarix-hazelnut'
   },
@@ -147,7 +146,7 @@ export const products: Product[] = [
     price: 750,
     priceWithVat: 870,
     volume: '750ml',
-    image: '/placeholder.svg',
+    image: '/products/coconut.png',
     category: 'regular',
     color: 'bg-nextarix-coconut'
   },
@@ -184,7 +183,7 @@ export const products: Product[] = [
     price: 750,
     priceWithVat: 870,
     volume: '750ml',
-    image: '/placeholder.svg',
+    image: '/products/mojito.png',
     category: 'regular',
     color: 'bg-nextarix-mojito'
   },
@@ -223,7 +222,7 @@ export const products: Product[] = [
     price: 750,
     priceWithVat: 870,
     volume: '750ml',
-    image: '/placeholder.svg',
+    image: '/products/strawberry.png',
     category: 'sugar-free',
     color: 'bg-nextarix-strawberry'
   },
@@ -235,7 +234,7 @@ export const products: Product[] = [
     price: 750,
     priceWithVat: 870,
     volume: '750ml',
-    image: '/placeholder.svg',
+    image: '/products/blue%20caracao.png',
     category: 'sugar-free',
     color: 'bg-nextarix-blueberry'
   },
@@ -247,7 +246,7 @@ export const products: Product[] = [
     price: 750,
     priceWithVat: 870,
     volume: '750ml',
-    image: '/placeholder.svg',
+    image: '/products/vanilla.png',
     category: 'sugar-free',
     color: 'bg-nextarix-vanilla'
   },
@@ -259,7 +258,7 @@ export const products: Product[] = [
     price: 750,
     priceWithVat: 870,
     volume: '750ml',
-    image: '/placeholder.svg',
+    image: '/products/caramel.png',
     category: 'sugar-free',
     color: 'bg-nextarix-caramel'
   }

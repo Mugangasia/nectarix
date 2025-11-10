@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Product Images</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        .image-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+        .image-item { text-align: center; border: 1px solid #ddd; padding: 10px; border-radius: 8px; }
+        .image-item img { max-width: 100%; height: 200px; object-fit: cover; border-radius: 4px; }
+        .error { color: red; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Nectarix Product Images Test</h1>
+    <p>This page tests if all product images are loading correctly. If any images show as broken, there might be a path or file issue.</p>
+    
+    <div class="image-grid">
+        <div class="image-item">
+            <h3>Blue Curaçao</h3>
+            <img src="/products/blue%20caracao.png" alt="Blue Caracao" onerror="this.nextSibling.style.display='block';">
+            <div class="error" style="display:none;">❌ Image failed to load</div>
+        </div>
+        
+        <div class="image-item">
+            <h3>Caramel</h3>
+            <img src="/products/caramel.png" alt="Caramel" onerror="this.nextSibling.style.display='block';">
+            <div class="error" style="display:none;">❌ Image failed to load</div>
+        </div>
+        
+        <div class="image-item">
+            <h3>Chocolate</h3>
+            <img src="/products/chocolate.png" alt="Chocolate" onerror="this.nextSibling.style.display='block';">
+            <div class="error" style="display:none;">❌ Image failed to load</div>
+        </div>
+        
+        <div class="image-item">
+            <h3>Coconut</h3>
+            <img src="/products/coconut.png" alt="Coconut" onerror="this.nextSibling.style.display='block';">
+            <div class="error" style="display:none;">❌ Image failed to load</div>
+        </div>
+        
+        <div class="image-item">
+            <h3>Hazelnut</h3>
+            <img src="/products/hazelnut.png" alt="Hazelnut" onerror="this.nextSibling.style.display='block';">
+            <div class="error" style="display:none;">❌ Image failed to load</div>
+        </div>
+        
+        <div class="image-item">
+            <h3>Mojito</h3>
+            <img src="/products/mojito.png" alt="Mojito" onerror="this.nextSibling.style.display='block';">
+            <div class="error" style="display:none;">❌ Image failed to load</div>
+        </div>
+        
+        <div class="image-item">
+            <h3>Vanilla</h3>
+            <img src="/products/vanilla.png" alt="Vanilla" onerror="this.nextSibling.style.display='block';">
+            <div class="error" style="display:none;">❌ Image failed to load</div>
+        </div>
+    </div>
+    
+    <h2>Cache Clearing Instructions</h2>
+    <p>If images are not showing:</p>
+    <ol>
+        <li><strong>Hard Refresh:</strong> Press <code>Ctrl + F5</code> (Windows) or <code>Cmd + Shift + R</code> (Mac)</li>
+        <li><strong>Clear Browser Cache:</strong> Open DevTools (F12) → Right-click refresh button → "Empty Cache and Hard Reload"</li>
+        <li><strong>Restart Dev Server:</strong> Stop the server and run <code>npm run dev</code> or <code>bun run dev</code> again</li>
+        <li><strong>Check Developer Console:</strong> Press F12 and look for any 404 errors in the Console tab</li>
+    </ol>
+</body>
+</html>

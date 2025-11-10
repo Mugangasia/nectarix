@@ -58,7 +58,20 @@ const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
         <div className={`absolute inset-0 ${getBottleColor()} opacity-80`}></div>
         <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC4xIj48cGF0aCBkPSJNMzYgMzRjMC0yLjIxLTEuNzktNC00LTRzLTQgMS43OS00IDQgMS43OSA0IDQgNCA0LTEuNzkgNC00ek0yNCAzNGMwLTIuMjEtMS43OS00LTQtNHMtNCAxLjc5LTQgNCAzLjc5IDQgNCA0IDQtMS43OSA0LTR6bTI0IDBjMC0yLjIxLTEuNzktNC00LTRzLTQgMS43OS00IDQgMS43OSA0IDQgNCA0LTEuNzkgNC00eiI+PC9wYXRoPjwvZz48L2c+PC9zdmc+')] opacity-30"></div>
         <div className="relative z-10 transform transition-transform duration-300 hover:scale-110">
-          <div className="w-20 h-48 bg-white/20 backdrop-blur-sm rounded-full mx-auto flex items-center justify-center">
+          {product.image !== '/placeholder.svg' ? (
+            <img 
+              src={product.image} 
+              alt={product.name}
+              className="w-32 h-48 object-contain mx-auto"
+              onError={(e) => {
+                // Fallback to stylized bottle if image fails to load
+                e.currentTarget.style.display = 'none';
+                const fallback = e.currentTarget.nextElementSibling as HTMLElement;
+                if (fallback) fallback.style.display = 'flex';
+              }}
+            />
+          ) : null}
+          <div className={`w-20 h-48 bg-white/20 backdrop-blur-sm rounded-full mx-auto flex items-center justify-center ${product.image !== '/placeholder.svg' ? 'hidden' : 'flex'}`}>
             <div className="w-12 h-40 rounded-full bg-white/30 backdrop-blur-md"></div>
           </div>
         </div>
